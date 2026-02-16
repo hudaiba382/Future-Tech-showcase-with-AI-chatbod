@@ -1,0 +1,499 @@
+{
+  "technologies": {
+    "ai": {
+      "title": "Artificial Intelligence",
+      "description": "Explore the cutting-edge world of AI with machine learning, neural networks, and intelligent systems that are transforming every industry.",
+      "icon": "fas fa-brain",
+      "color": "#00d4ff",
+      "trends": [
+        {
+          "name": "Responsible AI Development",
+          "description": "Focus on ethical AI development and deployment with transparency and accountability.",
+          "impact": "High",
+          "timeline": "2025-2027"
+        },
+        {
+          "name": "AI-Powered Agents",
+          "description": "Autonomous AI systems that can perform complex tasks with minimal human intervention.",
+          "impact": "Very High",
+          "timeline": "2025-2030"
+        },
+        {
+          "name": "Quantum-AI Integration",
+          "description": "Combining quantum computing with AI for unprecedented computational capabilities.",
+          "impact": "Revolutionary",
+          "timeline": "2027-2035"
+        },
+        {
+          "name": "Personalized AI Applications",
+          "description": "AI systems tailored to individual needs in healthcare, education, and daily life.",
+          "impact": "High",
+          "timeline": "2025-2028"
+        }
+      ],
+      "careers": [
+        {
+          "title": "AI Engineer",
+          "growth": "+85%",
+          "salary": "$120k-180k",
+          "description": "Design and develop AI systems and machine learning models."
+        },
+        {
+          "title": "Machine Learning Specialist",
+          "growth": "+75%",
+          "salary": "$110k-160k",
+          "description": "Create algorithms that enable computers to learn and make decisions."
+        },
+        {
+          "title": "AI Ethicist",
+          "growth": "+90%",
+          "salary": "$100k-150k",
+          "description": "Ensure responsible AI development and address ethical concerns."
+        },
+        {
+          "title": "Prompt Engineer",
+          "growth": "+200%",
+          "salary": "$80k-140k",
+          "description": "Optimize AI interactions through effective prompt design and testing."
+        }
+      ],
+      "stats": {
+        "market_size": "$1.8T by 2030",
+        "growth_rate": "40% annually",
+        "adoption": "85% of enterprises",
+        "jobs_created": "97M by 2025"
+      }
+    },
+    "robotics": {
+      "title": "Robotics",
+      "description": "Discover advanced robotics from humanoid companions to industrial automation systems revolutionizing manufacturing and daily life.",
+      "icon": "fas fa-robot",
+      "color": "#ff6b35",
+      "trends": [
+        {
+          "name": "Humanoid Robots",
+          "description": "Human-like robots for service, companionship, and complex task execution.",
+          "impact": "High",
+          "timeline": "2025-2030"
+        },
+        {
+          "name": "Collaborative Robotics",
+          "description": "Robots designed to work safely alongside humans in shared workspaces.",
+          "impact": "Very High",
+          "timeline": "2025-2027"
+        },
+        {
+          "name": "AI-Enhanced Systems",
+          "description": "Robots with advanced AI capabilities for learning and adaptation.",
+          "impact": "Revolutionary",
+          "timeline": "2026-2032"
+        },
+        {
+          "name": "Medical Robotics",
+          "description": "Surgical robots and rehabilitation systems for healthcare applications.",
+          "impact": "High",
+          "timeline": "2025-2028"
+        }
+      ],
+      "careers": [
+        {
+          "title": "Robotics Engineer",
+          "growth": "+60%",
+          "salary": "$95k-140k",
+          "description": "Design and develop robotic systems and automation solutions."
+        },
+        {
+          "title": "Automation Specialist",
+          "growth": "+55%",
+          "salary": "$85k-125k",
+          "description": "Implement and optimize automated manufacturing processes."
+        },
+        {
+          "title": "Robot Programmer",
+          "growth": "+65%",
+          "salary": "$75k-115k",
+          "description": "Program and configure robotic systems for specific tasks."
+        },
+        {
+          "title": "Mechatronics Engineer",
+          "growth": "+50%",
+          "salary": "$90k-130k",
+          "description": "Integrate mechanical, electrical, and software systems in robotics."
+        }
+      ],
+      "stats": {
+        "market_size": "$260B by 2030",
+        "growth_rate": "26% annually",
+        "robots_deployed": "2M+ globally",
+        "productivity_gain": "30% average"
+      }
+    },
+    "vr": {
+      "title": "Virtual Reality",
+      "description": "Immerse yourself in virtual worlds with cutting-edge VR technology transforming gaming, education, and professional training.",
+      "icon": "fas fa-vr-cardboard",
+      "color": "#8b5cf6",
+      "trends": [
+        {
+          "name": "OLED Microdisplays",
+          "description": "Ultra-high resolution displays for more realistic visual experiences.",
+          "impact": "High",
+          "timeline": "2025-2027"
+        },
+        {
+          "name": "Haptic Feedback",
+          "description": "Advanced touch and force feedback systems for immersive interaction.",
+          "impact": "Very High",
+          "timeline": "2025-2028"
+        },
+        {
+          "name": "Standalone Devices",
+          "description": "Wireless VR headsets with built-in processing power and tracking.",
+          "impact": "High",
+          "timeline": "2025-2026"
+        },
+        {
+          "name": "Mixed Reality",
+          "description": "Blending virtual and physical worlds for enhanced experiences.",
+          "impact": "Revolutionary",
+          "timeline": "2027-2032"
+        }
+      ],
+      "careers": [
+        {
+          "title": "VR Developer",
+          "growth": "+70%",
+          "salary": "$85k-130k",
+          "description": "Create immersive virtual reality applications and experiences."
+        },
+        {
+          "title": "UX Designer",
+          "growth": "+65%",
+          "salary": "$80k-120k",
+          "description": "Design user interfaces and experiences for VR environments."
+        },
+        {
+          "title": "3D Artist",
+          "growth": "+60%",
+          "salary": "$70k-110k",
+          "description": "Create 3D models, textures, and environments for virtual worlds."
+        },
+        {
+          "title": "VR Content Creator",
+          "growth": "+80%",
+          "salary": "$60k-100k",
+          "description": "Develop engaging content and narratives for VR platforms."
+        }
+      ],
+      "stats": {
+        "market_size": "$87B by 2030",
+        "growth_rate": "31% annually",
+        "active_users": "31M+ globally",
+        "enterprise_adoption": "23% of companies"
+      }
+    },
+    "space": {
+      "title": "Space Technology",
+      "description": "Journey through commercial space exploration, satellite innovations, and the technologies enabling humanity's expansion beyond Earth.",
+      "icon": "fas fa-satellite",
+      "color": "#fbbf24",
+      "trends": [
+        {
+          "name": "Reusable Rockets",
+          "description": "Cost-effective launch systems that can be used multiple times.",
+          "impact": "Revolutionary",
+          "timeline": "2025-2027"
+        },
+        {
+          "name": "Small Satellites",
+          "description": "Miniaturized satellites for communication, Earth observation, and research.",
+          "impact": "High",
+          "timeline": "2025-2028"
+        },
+        {
+          "name": "Space Tourism",
+          "description": "Commercial space flights for civilian passengers and researchers.",
+          "impact": "High",
+          "timeline": "2025-2030"
+        },
+        {
+          "name": "Mars Colonization",
+          "description": "Establishing permanent human settlements on Mars.",
+          "impact": "Revolutionary",
+          "timeline": "2030-2040"
+        }
+      ],
+      "careers": [
+        {
+          "title": "Aerospace Engineer",
+          "growth": "+90%",
+          "salary": "$110k-160k",
+          "description": "Design spacecraft, satellites, and propulsion systems."
+        },
+        {
+          "title": "Satellite Systems Engineer",
+          "growth": "+85%",
+          "salary": "$105k-150k",
+          "description": "Develop and maintain satellite communication systems."
+        },
+        {
+          "title": "Mission Specialist",
+          "growth": "+75%",
+          "salary": "$120k-180k",
+          "description": "Plan and execute space missions and operations."
+        },
+        {
+          "title": "Space Data Analyst",
+          "growth": "+80%",
+          "salary": "$90k-135k",
+          "description": "Analyze data from satellites and space-based instruments."
+        }
+      ],
+      "stats": {
+        "market_size": "$737B by 2030",
+        "growth_rate": "9% annually",
+        "active_satellites": "5K+ in orbit",
+        "launch_cost_reduction": "90% since 2010"
+      }
+    },
+    "smart-cities": {
+      "title": "Smart Cities",
+      "description": "Explore IoT-connected urban infrastructure, sustainable transportation, and AI-powered city planning for more livable communities.",
+      "icon": "fas fa-city",
+      "color": "#10b981",
+      "trends": [
+        {
+          "name": "5G Connectivity",
+          "description": "Ultra-fast wireless networks enabling real-time city-wide communication.",
+          "impact": "Very High",
+          "timeline": "2025-2027"
+        },
+        {
+          "name": "IoT Sensors",
+          "description": "Network of sensors monitoring air quality, traffic, and infrastructure.",
+          "impact": "High",
+          "timeline": "2025-2028"
+        },
+        {
+          "name": "AI Urban Planning",
+          "description": "AI-driven optimization of city layouts, traffic flow, and resource allocation.",
+          "impact": "Revolutionary",
+          "timeline": "2026-2032"
+        },
+        {
+          "name": "Sustainable Transportation",
+          "description": "Electric and autonomous vehicles integrated with smart traffic systems.",
+          "impact": "Very High",
+          "timeline": "2025-2030"
+        }
+      ],
+      "careers": [
+        {
+          "title": "Smart City Planner",
+          "growth": "+70%",
+          "salary": "$85k-125k",
+          "description": "Design and implement smart city infrastructure and systems."
+        },
+        {
+          "title": "IoT Engineer",
+          "growth": "+75%",
+          "salary": "$90k-135k",
+          "description": "Develop and maintain Internet of Things sensor networks."
+        },
+        {
+          "title": "Urban Data Analyst",
+          "growth": "+65%",
+          "salary": "$80k-120k",
+          "description": "Analyze city data to optimize services and infrastructure."
+        },
+        {
+          "title": "Sustainability Consultant",
+          "growth": "+60%",
+          "salary": "$75k-115k",
+          "description": "Advise on environmental and sustainability initiatives."
+        }
+      ],
+      "stats": {
+        "market_size": "$2.5T by 2030",
+        "growth_rate": "25% annually",
+        "smart_cities": "1000+ worldwide",
+        "efficiency_gains": "20% average"
+      }
+    },
+    "blockchain": {
+      "title": "Blockchain",
+      "description": "Discover decentralized technologies, smart contracts, and Web3 innovations creating new economic models and digital ownership paradigms.",
+      "icon": "fab fa-bitcoin",
+      "color": "#f59e0b",
+      "trends": [
+        {
+          "name": "DeFi Evolution",
+          "description": "Decentralized finance platforms replacing traditional banking services.",
+          "impact": "Revolutionary",
+          "timeline": "2025-2028"
+        },
+        {
+          "name": "Cross-Chain Solutions",
+          "description": "Interoperability between different blockchain networks.",
+          "impact": "Very High",
+          "timeline": "2025-2027"
+        },
+        {
+          "name": "NFTs Beyond Art",
+          "description": "Non-fungible tokens for real estate, identity, and intellectual property.",
+          "impact": "High",
+          "timeline": "2025-2030"
+        },
+        {
+          "name": "Sustainable Blockchain",
+          "description": "Energy-efficient consensus mechanisms and carbon-neutral operations.",
+          "impact": "High",
+          "timeline": "2025-2028"
+        }
+      ],
+      "careers": [
+        {
+          "title": "Blockchain Developer",
+          "growth": "+85%",
+          "salary": "$100k-150k",
+          "description": "Build decentralized applications and blockchain protocols."
+        },
+        {
+          "title": "Smart Contract Engineer",
+          "growth": "+90%",
+          "salary": "$110k-160k",
+          "description": "Develop and audit smart contracts for various applications."
+        },
+        {
+          "title": "DeFi Specialist",
+          "growth": "+95%",
+          "salary": "$120k-180k",
+          "description": "Design and implement decentralized financial products."
+        },
+        {
+          "title": "Crypto Analyst",
+          "growth": "+70%",
+          "salary": "$85k-130k",
+          "description": "Analyze cryptocurrency markets and blockchain projects."
+        }
+      ],
+      "stats": {
+        "market_size": "$2T+ market cap",
+        "growth_rate": "45% annually",
+        "defi_tvl": "$200B+ locked",
+        "adoption_rate": "15% of population"
+      }
+    },
+    "metaverse": {
+      "title": "Metaverse",
+      "description": "Enter virtual worlds where digital and physical realities converge, creating new opportunities for work, play, and social interaction.",
+      "icon": "fas fa-globe",
+      "color": "#ec4899",
+      "trends": [
+        {
+          "name": "Photorealistic Avatars",
+          "description": "Highly detailed digital representations of users in virtual spaces.",
+          "impact": "High",
+          "timeline": "2025-2028"
+        },
+        {
+          "name": "Virtual Real Estate",
+          "description": "Digital land ownership and development in virtual worlds.",
+          "impact": "Very High",
+          "timeline": "2025-2030"
+        },
+        {
+          "name": "Web3 Integration",
+          "description": "Blockchain-based ownership and transactions in virtual environments.",
+          "impact": "Revolutionary",
+          "timeline": "2026-2032"
+        },
+        {
+          "name": "Digital Fashion",
+          "description": "Virtual clothing and accessories for avatars and digital identity.",
+          "impact": "High",
+          "timeline": "2025-2027"
+        }
+      ],
+      "careers": [
+        {
+          "title": "Metaverse Developer",
+          "growth": "+100%",
+          "salary": "$95k-145k",
+          "description": "Create virtual worlds and metaverse applications."
+        },
+        {
+          "title": "Virtual World Designer",
+          "growth": "+90%",
+          "salary": "$85k-130k",
+          "description": "Design immersive virtual environments and experiences."
+        },
+        {
+          "title": "3D Environment Artist",
+          "growth": "+80%",
+          "salary": "$75k-120k",
+          "description": "Create 3D assets and environments for virtual worlds."
+        },
+        {
+          "title": "Digital Asset Creator",
+          "growth": "+85%",
+          "salary": "$70k-115k",
+          "description": "Design and develop digital items, NFTs, and virtual goods."
+        }
+      ],
+      "stats": {
+        "market_size": "$800B by 2030",
+        "growth_rate": "39% annually",
+        "active_users": "400M+ globally",
+        "virtual_economy": "$54B in 2022"
+      }
+    }
+  },
+  "timeline": [
+    {
+      "year": 2025,
+      "title": "AI Revolution Begins",
+      "description": "Widespread adoption of AI agents, autonomous vehicles hit the mainstream, and quantum computing breakthroughs.",
+      "technologies": ["ai", "robotics"],
+      "milestones": [
+        "AI agents become mainstream in business",
+        "Level 4 autonomous vehicles deployed",
+        "Quantum advantage in specific applications"
+      ]
+    },
+    {
+      "year": 2027,
+      "title": "Immersive Reality",
+      "description": "VR/AR becomes mainstream, metaverse platforms mature, and brain-computer interfaces emerge.",
+      "technologies": ["vr", "metaverse"],
+      "milestones": [
+        "VR adoption reaches 100M+ users",
+        "First commercial brain-computer interfaces",
+        "Metaverse economies exceed $100B"
+      ]
+    },
+    {
+      "year": 2030,
+      "title": "Smart Everything",
+      "description": "Smart cities become the norm, space tourism launches, and blockchain powers global finance.",
+      "technologies": ["smart-cities", "space", "blockchain"],
+      "milestones": [
+        "1000+ smart cities globally",
+        "Commercial space tourism begins",
+        "CBDCs adopted by major economies"
+      ]
+    },
+    {
+      "year": 2035,
+      "title": "Post-Human Era",
+      "description": "AGI achieved, Mars colonies established, and digital consciousness becomes possible.",
+      "technologies": ["ai", "space"],
+      "milestones": [
+        "Artificial General Intelligence achieved",
+        "First permanent Mars colony",
+        "Digital consciousness experiments"
+      ]
+    }
+  ]
+}
+

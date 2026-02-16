@@ -1,0 +1,16 @@
+.container{
+    border: 3px solid blue;
+}
+.row{
+    border: 3px solid saddlebrown;
+}
+.col-12{
+    border: 2px solid violet;
+}
+.col-8{
+    border: 3px solid palevioletred;
+}
+.col-4{
+    border: 3px solid gold;
+
+}
